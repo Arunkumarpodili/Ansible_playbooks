@@ -1,0 +1,7 @@
+- name: test local machine
+  hosts: local
+  connection: local
+  tasks:
+  - name: hello local
+    ansible.builtin.debug:
+     msg: "Hi from local"

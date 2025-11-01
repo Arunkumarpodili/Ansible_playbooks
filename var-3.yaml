@@ -1,0 +1,9 @@
+- name: testing variables
+  hosts: local
+  connection: local
+  vars_files:
+    - var.yaml
+  tasks:
+  - name: testing global variables
+    ansible.builtin.debug:
+      msg: "Hi my name is {{ myname }}, and my age is {{ age }}, my gender is {{ gender }}"

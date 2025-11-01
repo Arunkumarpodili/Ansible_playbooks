@@ -1,0 +1,17 @@
+- name: testing variables
+  hosts: local
+  connection: local
+  vars_prompt:
+    - name: myname
+      prompt: Enter your name
+      private: true
+    - name: age
+      prompt: Enter your age
+      private: true
+    - name: gender
+      prompt: Enter your gender
+      private: true
+  tasks:
+  - name: testing prompt variables
+    ansible.builtin.debug:
+      msg: "Hi my name is {{ myname }}, and my age is {{ age }}, my gender is {{ gender }}"

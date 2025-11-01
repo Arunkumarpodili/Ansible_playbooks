@@ -1,0 +1,17 @@
+- name: printing locala and global variables
+  hosts: local
+  connection: local
+  vars:
+    myname: Arunkumar
+    age: 26
+  tasks:
+  - name: printing local variables
+    vars:
+      myname: John
+      hobbies: playing music
+    ansible.builtin.debug:
+      msg: "Hi my name {{ myname }},and my hobies is {{ hobbies }}"
+  - name: printing global variables
+    ansible.builtin.debug:
+      msg: "Hi my name is {{ myname }}, age is {{ age }}"
+

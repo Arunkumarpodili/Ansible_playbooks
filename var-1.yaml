@@ -1,0 +1,11 @@
+- name: testing variables
+  hosts: local
+  connection: local
+  vars:
+    myname: Arunkumar
+    age: 26
+    gender: male
+  tasks:
+  - name: testing global variables
+    ansible.builtin.debug:
+      msg: "Hi my name is {{ myname }}, and my age is {{ age }}, my gender is {{ gender }}"

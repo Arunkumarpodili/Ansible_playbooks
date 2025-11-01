@@ -1,0 +1,7 @@
+- name: variable from inventory
+  hosts: local
+  connection: local
+  tasks:
+    - name: printing inventory variables
+      ansible.builtin.debug:
+        msg: "{{ GREETING }}"
